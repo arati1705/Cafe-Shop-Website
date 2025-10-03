@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    *{
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+
+    .navbar{
+        display: flex;
+        background-color: #fff;
+        padding: 15px 20px;
+        box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+    }
+    .navbar .logo{
+        color: rgb(194, 19, 89);
+        font-weight: bold;
+        font-size: 30px;
+        margin-right: 200px;
+        margin-left: 170px;
+    }
+    .navbar ul{
+        align-items: center;
+        display: flex;
+        gap: 30px;
+    }
+    .navbar ul li{
+        display: inline-block;
+    }
+    .navbar ul li a{
+        font-size: 16px;
+        font-weight: bold;
+        text-decoration: none;
+        color: #000;
+        transition: color 0.3s ease;
+    }
+    .navbar ul li a:hover,
+    .navbar ul li a:active
+    
+    {
+            color: #2196f3;
+    }
+
+
+    /* Section Styling */
+.promo-section {
+  text-align: center;
+  padding: 50px 20px;
+  background: #fff;
+}
+
+.promo-section h2 {
+  font-size: 28px;
+  margin-bottom: 40px;
+  font-weight: bold;
+}
+
+.promo-section h2 span {
+  color: #e91e63; /* Pink highlight */
+}
+
+/* Container */
+.promo-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* Card Styling */
+.promo-card {
+  background: #fdfdfd;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  max-width: 400px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+
+.promo-card:hover {
+  transform: translateY(-5px);
+}
+
+.promo-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.promo-card p {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 10px 0 20px;
+}
+
+/* Button */
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #e91e63;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #c2185b;
+}
+
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #333;
+}
+
+/* Section */
+.categories {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.categories h2 {
+  font-size: 26px;
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+.categories h2 span {
+  color: #e91e63; /* pink highlight */
+}
+
+/* Rows */
+.category-row {
+  padding: 40px 20px;
+  margin-bottom: 20px;
+}
+
+.category-row.purple {
+  background: #eae4f8;  /* light lavender */
+}
+
+.category-row.white {
+  background: #f9f9f9;  /* soft white */
+}
+
+.category-row h3 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.category-row h3 span {
+  color: #e91e63;
+}
+
+/* Items */
+.category-items {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-bottom: 20px;
+}
+
+.category-items .item {
+  text-align: center;
+  width: 120px;
+}
+
+.category-items .item img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #fff;
+  box-shadow: 0px 3px 6px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.category-items .item img:hover {
+  transform: scale(1.1);
+}
+
+.category-items .item p {
+  font-size: 14px;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* View Button */
+.view-btn {
+  display: inline-block;
+  padding: 8px 18px;
+  background: linear-gradient(90deg, #e91e63, #f06292);
+  color: #fff;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.view-btn:hover {
+  background: linear-gradient(90deg, #d81b60, #ec407a);
+}
+
+/* Footer Strip */
+.footer-strip {
+  background: #e91e63;
+  text-align: center;
+  padding: 15px 20px;
+  color: #fff;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.footer-strip span {
+  display: block;
+  margin-top: 5px;
+  font-size: 13px;
+  font-weight: normal;
+}
+
+    /* Newsletter */
+.newsletter {
+  background: #e6dff5;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.newsletter h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.newsletter h3 span {
+  color: #e91e63;
+}
+
+.newsletter p {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.newsletter-form {
+  display: inline-flex;
+  border: 1px solid #333;
+}
+
+.newsletter-form input {
+  padding: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.newsletter-form button {
+  padding: 10px 15px;
+  background: #333;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Our Specialty */
+.specialty {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.specialty h3 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.specialty h3 span {
+  color: #e91e63;
+}
+
+.specialty-items {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.specialty-items div {
+  text-align: center;
+  max-width: 150px;
+}
+
+.specialty-items img {
+  width: 40px;
+  margin-bottom: 10px;
+}
+
+/* Most Searched */
+.most-searched {
+  background: #f5f6f7;
+  padding: 15px 20px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.most-searched a {
+  color: #e91e63;
+  text-decoration: none;
+}
+
+.most-searched a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.main-footer {
+  background: #fff;
+  padding: 40px 20px;
+  border-top: 1px solid #eee;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.footer-logo img {
+  width: 120px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 50px;
+}
+
+.footer-links ul {
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: #e91e63;
+}
+
+.footer-social h4 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.footer-social a img {
+  width: 20px;
+  margin: 0 5px;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 12px;
+  color: #666;
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+}
+
+.footer-bottom a {
+  color: #e91e63;
+  text-decoration: none;
+}
+
+
+
+
+    </style>
+</head>
+<body>
+    <div class="navbar">
+  <div class="logo">Cake Shop</div>
+  <ul>
+    <li><a href="#" class="active">Home</a></li>
+    <li><a href="#">Our Products</a></li>
+    <li><a href="#">About us</a></li>
+    <li><a href="#">Our History</a></li>
+    
+    <li><a href="#">Blogs</a></li>
+    <li><a href="#">Wedding Cakes</a></li>
+  </ul>
+</div>
+
+
+<section class="promo-section">
+  <h2>Bring A Box Of <span>Happiness</span> Today</h2>
+  
+  <div class="promo-container">
+    
+    <!-- Left Card -->
+    <div class="promo-card">
+      <img src="delivery.jpg" alt="Delivery Image">
+      <p>Delivering at your doorstep.</p>
+      <a href="#" class="btn">Order Online</a>
+    </div>
+    
+    <!-- Right Card -->
+    <div class="promo-card">
+      <img src="store.jpg" alt="Store Image">
+      <p>Visit Our Nearest Store</p>
+      <a href="#" class="btn">Visit Our Nearest Store</a>
+    </div>
+    
+  </div>
+</section>
+
+ <section class="categories">
+    <h2>Shop By <span>Bestseller Categories</span></h2>
+
+    <!-- Row 1 -->
+    <div class="category-row purple">
+      <h3>Shop By <span>Cake</span></h3>
+      <div class="category-items">
+        <div class="item"><img src="cake1.jpg"alt="cake2"><p>Tall and Fancy</p></div>
+        <div class="item"><img src="cake2.jpg"alt="cake1"><p>Exotic Cakes</p></div>
+        <div class="item"><img src="cake3.jpg"alt="cake1"><p>Premium Cakes</p></div>
+        <div class="item"><img src="cake4.jpg"alt="cake1"><p>Designer Cakes</p></div>
+      </div>
+      <a href="#" class="view-btn">View All</a>
+    </div>
+
+    <!-- Row 2 -->
+    <div class="category-row white">
+      <h3>Shop By <span>3D Cakes</span></h3>
+      <div class="category-items">
+        <div class="item"><img src="3dcake1.jpg"alt="cake1"><p>Wedding Cakes</p></div>
+        <div class="item"><img src="3dcake2.jpg"alt="cake1"><p>Photo Cakes</p></div>
+        <div class="item"><img src="3dcake3.jpg"alt="cake1"><p>Cartoon Cakes</p></div>
+        <div class="item"><img src="3dcake4.jpg"alt="cake1"><p>2D Cakes</p></div>
+      </div>
+      <a href="#" class="view-btn">View All</a>
+    </div>
+
+    <!-- Row 3 -->
+    <div class="category-row purple">
+      <h3>Shop By <span>Pastry</span></h3>
+      <div class="category-items">
+        <div class="item"><img src="pastry1.jpg"alt="cake1"><p>Fresh Cream Pastries</p></div>
+        <div class="item"><img src="pastry2.jpg"alt="cake1"><p>Chocolate Pastries</p></div>
+        <div class="item"><img src="pastry3.jpg"alt="cake1"><p>CRP Pastries</p></div>
+        <div class="item"><img src="pastry4.jpg"alt="cake1"><p>Swiss Roll Pastries</p></div>
+      </div>
+      <a href="#" class="view-btn">View All</a>
+    </div>
+
+    <!-- Row 4 -->
+    <div class="category-row white">
+      <h3>Shop By <span>Savories</span></h3>
+      <div class="category-items">
+        <div class="item"><img src="savoury1.jpg"alt="cake1"><p>Burgers</p></div>
+        <div class="item"><img src="savoury2.jpg"alt="cake1"><p>Pizza</p></div>
+        <div class="item"><img src="savoury3.jpg"alt="cake1"><p>Rolls</p></div>
+        <div class="item"><img src="savoury4.jpg"alt="cake1"><p>Patties & Puffs</p></div>
+      </div>
+      <a href="#" class="view-btn">View All</a>
+    </div>
+
+    <!-- Row 5 -->
+    <div class="category-row purple">
+      <h3>Shop By <span>Chocolates</span></h3>
+      <div class="category-items">
+        <div class="item"><img src="choco1.jpg"alt="cake1"><p>Chocolate Bars</p></div>
+        <div class="item"><img src="choco2.jpg"alt="cake1"><p>Chocolate Bouquets</p></div>
+        <div class="item"><img src="choco3.jpg"alt="cake1"><p>Rose Bouquet</p></div>
+        <div class="item"><img src="choco4.jpg"alt="cake1"><p>Valentine Special</p></div>
+      </div>
+      <a href="#" class="view-btn">View All</a>
+    </div>
+  </section>
+
+  <!-- Footer Strip -->
+  <footer class="footer-strip">
+    <p>Placing your first order? Get Upto 15% OFF!  
+       <span>Use Code : monginis</span>
+    </p>
+
+  </footer>
+
+
+  <!-- Newsletter Signup -->
+<section class="newsletter">
+  <h3>Know The Sweet <span>Deal First !</span></h3>
+  <p>Sign Up to our newsletter and get to know the sweets first !</p>
+  <form class="newsletter-form">
+    <input type="email" placeholder="Enter your email address" required>
+    <button type="submit">Subscribe</button>
+  </form>
+</section>
+
+<!-- Our Specialty -->
+<section class="specialty">
+  <h3>Our <span>Speciality</span></h3>
+  <div class="specialty-items">
+    <div><img src="icon1.png"alt="cake1"><p>Safe & Hygienic Bakery</p></div>
+    <div><img src="icon2.png"alt="cake1"><p>Delivery in 700+ Cities</p></div>
+    <div><img src="icon3.png"alt="cake1"><p>Trusted By 20 Million</p></div>
+    <div><img src="icon4.png"alt="cake1"><p>Services in 18000+ pincodes</p></div>
+  </div>
+</section>
+
+<!-- Most Searched -->
+<section class="most-searched">
+  <p>
+    MOST SEARCHED FOR ON MONGINIS :
+    <a href="#">Cakes</a> | <a href="#">3D & SP Cakes</a> | <a href="#">Pastries</a> | 
+    <a href="#">Savouries</a> | <a href="#">Chocolates</a> | <a href="#">Cakes Deals</a>
+  </p>
+</section>
+
+<!-- Footer -->
+<footer class="main-footer">
+  <div class="footer-content">
+    <div class="footer-logo">
+      <img src="logo.png" alt="Monginis Logo">
+    </div>
+    <div class="footer-links">
+      <ul>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Become Franchise</a></li>
+        <li><a href="#">Become Vendor</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">Cakes</a></li>
+        <li><a href="#">3D & SP Cakes</a></li>
+        <li><a href="#">Pastries</a></li>
+        <li><a href="#">Savouries</a></li>
+        <li><a href="#">Chocolates</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">Download Brochure</a></li>
+        <li><a href="#">Recognition & Awards</a></li>
+        <li><a href="#">Cake Studios</a></li>
+        <li><a href="#">Our Factories</a></li>
+      </ul>
+    </div>
+    <div class="footer-social">
+      <h4>Connect with us</h4>
+      <a href="#"><img src="fb.png"alt="cake1"></a>
+      <a href="#"><img src="twitter.png"alt="cake1"></a>
+      <a href="#"><img src="yt.png"alt="cake1"></a>
+      <a href="#"><img src="insta.png"alt="cake1"></a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>Copyright © Monginis. All rights reserved</p>
+    <p>Designed & Developed by <a href="#">GIPAT</a></p>
+  </div>
+</footer>
+
+
+
+</body>
+</html>
